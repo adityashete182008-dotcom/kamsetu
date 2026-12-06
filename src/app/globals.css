@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --ks-forest: #123C35;
+  --ks-saffron: #F4A340;
+  --ks-ivory: #F6F4EE;
+  --ks-charcoal: #252B29;
+  --ks-white: #FFFFFF;
+  --ks-success: #21865B;
+  --ks-error: #C74646;
+}
+
+html,
+body {
+  background-color: var(--ks-ivory);
+  color: var(--ks-charcoal);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Minimum 44px touch targets for mobile accessibility */
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+
